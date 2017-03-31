@@ -5,6 +5,7 @@
 # To continue developing on this project:
 * download the code.
 * open the project in MicroChip MpLab X.
+* Copy template project.
 * choose compiler.
 * press Make and program device.
 
