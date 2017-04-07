@@ -11,6 +11,10 @@
 
 # Prerequisites:
 * Install MpLab X : [Download MpLAb](http://www.microchip.com/mplab/mplab-x-ide)
+* Install plugins:
+  * Mplab code configurator 
+  * SDCC plugin
+
 
 # Compilers:
 ## Compile with XC8 compiler:
